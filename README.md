@@ -26,7 +26,7 @@ TriSpark/
 │ ├── popup.html
 │ ├── popup.js
 │ ├── content.js
-│ ├── background.js (optional)
+│ ├── background.js
 │ └── manifest.json
 ├── frontend/ # Frontend design files (CSS, overlay, tooltip)
 └── README.md
